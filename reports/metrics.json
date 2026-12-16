@@ -1,0 +1,355 @@
+{
+  "seed": 42,
+  "size": 128,
+  "epochs": 3,
+  "fine_tune_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "patience": 3,
+  "threshold": 0.7,
+  "architecture": "mobilenet_v3_large",
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "organic",
+    "paper",
+    "plastic"
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "dataset": "RealWaste",
+  "version": "realwaste-c9915eab18a8",
+  "sha256": "c9915eab18a831198877a8634987635272f66080be60ab13807c9f11f6a7a6b1",
+  "counts": {
+    "train": 2798,
+    "validation": 559,
+    "test": 560
+  },
+  "manifest_sha256": "e783ea58375a2fa067755e6265ad704353405e9619f141d9cc9e1b7d6db7e600",
+  "validation": {
+    "epoch": 1,
+    "phase": "frozen",
+    "train_loss": 0.7291164778444578,
+    "train_accuracy": 0.724446032880629,
+    "train_macro_f1": 0.710991437184641,
+    "validation_loss": 0.5129120087314377,
+    "validation_accuracy": 0.8246869409660107,
+    "validation_macro_f1": 0.8097070739397548
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "phase": "frozen",
+      "train_loss": 0.7291164778444578,
+      "train_accuracy": 0.724446032880629,
+      "train_macro_f1": 0.710991437184641,
+      "validation_loss": 0.5129120087314377,
+      "validation_accuracy": 0.8246869409660107,
+      "validation_macro_f1": 0.8097070739397548
+    },
+    {
+      "epoch": 2,
+      "phase": "frozen",
+      "train_loss": 0.4012816177469394,
+      "train_accuracy": 0.856325947105075,
+      "train_macro_f1": 0.8485956008288436,
+      "validation_loss": 0.4752050972733587,
+      "validation_accuracy": 0.8264758497316637,
+      "validation_macro_f1": 0.8078231449633647
+    },
+    {
+      "epoch": 3,
+      "phase": "frozen",
+      "train_loss": 0.30110626913250305,
+      "train_accuracy": 0.8913509649749821,
+      "train_macro_f1": 0.8881814800294651,
+      "validation_loss": 0.5843425252023344,
+      "validation_accuracy": 0.8014311270125224,
+      "validation_macro_f1": 0.7886810702717982
+    },
+    {
+      "epoch": 4,
+      "phase": "fine-tune",
+      "train_loss": 0.6309318316246971,
+      "train_accuracy": 0.7612580414581844,
+      "train_macro_f1": 0.7512294854406374,
+      "validation_loss": 0.4848079464143419,
+      "validation_accuracy": 0.8228980322003577,
+      "validation_macro_f1": 0.8094745908440343
+    }
+  ],
+  "device": "cpu",
+  "torch_version": "2.14.0+cpu",
+  "training_epochs": 4,
+  "accuracy": 0.825,
+  "macro_f1": 0.8223920553681369,
+  "weighted_f1": 0.8252371979946198,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.864406779661017,
+      "recall": 0.7846153846153846,
+      "f1-score": 0.8225806451612904,
+      "support": 65.0
+    },
+    "glass": {
+      "precision": 0.7457627118644068,
+      "recall": 0.7457627118644068,
+      "f1-score": 0.7457627118644068,
+      "support": 59.0
+    },
+    "metal": {
+      "precision": 0.9080459770114943,
+      "recall": 0.7053571428571429,
+      "f1-score": 0.7939698492462312,
+      "support": 112.0
+    },
+    "organic": {
+      "precision": 0.9666666666666667,
+      "recall": 0.9586776859504132,
+      "f1-score": 0.9626556016597511,
+      "support": 121.0
+    },
+    "paper": {
+      "precision": 0.8,
+      "recall": 0.9577464788732394,
+      "f1-score": 0.8717948717948718,
+      "support": 71.0
+    },
+    "plastic": {
+      "precision": 0.6933333333333334,
+      "recall": 0.7878787878787878,
+      "f1-score": 0.7375886524822695,
+      "support": 132.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      51,
+      2,
+      0,
+      0,
+      7,
+      5
+    ],
+    [
+      0,
+      44,
+      1,
+      1,
+      2,
+      11
+    ],
+    [
+      2,
+      0,
+      79,
+      1,
+      2,
+      28
+    ],
+    [
+      1,
+      2,
+      1,
+      116,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      68,
+      2
+    ],
+    [
+      4,
+      11,
+      6,
+      2,
+      5,
+      104
+    ]
+  ],
+  "normalized_confusion_matrix": [
+    [
+      0.7846153846153846,
+      0.03076923076923077,
+      0.0,
+      0.0,
+      0.1076923076923077,
+      0.07692307692307693
+    ],
+    [
+      0.0,
+      0.7457627118644068,
+      0.01694915254237288,
+      0.01694915254237288,
+      0.03389830508474576,
+      0.1864406779661017
+    ],
+    [
+      0.017857142857142856,
+      0.0,
+      0.7053571428571429,
+      0.008928571428571428,
+      0.017857142857142856,
+      0.25
+    ],
+    [
+      0.008264462809917356,
+      0.01652892561983471,
+      0.008264462809917356,
+      0.9586776859504132,
+      0.008264462809917356,
+      0.0
+    ],
+    [
+      0.014084507042253521,
+      0.0,
+      0.0,
+      0.0,
+      0.9577464788732394,
+      0.028169014084507043
+    ],
+    [
+      0.030303030303030304,
+      0.08333333333333333,
+      0.045454545454545456,
+      0.015151515151515152,
+      0.03787878787878788,
+      0.7878787878787878
+    ]
+  ],
+  "model_bytes": 17028115,
+  "average_inference_ms": 16.52433500000338,
+  "evaluation_device": "cpu",
+  "validation_threshold_analysis": [
+    {
+      "threshold": 0.5,
+      "routed": 508,
+      "coverage": 0.9087656529516994,
+      "routed_accuracy": 0.8681102362204725
+    },
+    {
+      "threshold": 0.6,
+      "routed": 452,
+      "coverage": 0.8085867620751341,
+      "routed_accuracy": 0.9004424778761062
+    },
+    {
+      "threshold": 0.7,
+      "routed": 400,
+      "coverage": 0.7155635062611807,
+      "routed_accuracy": 0.9175
+    },
+    {
+      "threshold": 0.8,
+      "routed": 328,
+      "coverage": 0.5867620751341681,
+      "routed_accuracy": 0.9420731707317073
+    },
+    {
+      "threshold": 0.9,
+      "routed": 246,
+      "coverage": 0.4400715563506261,
+      "routed_accuracy": 0.967479674796748
+    }
+  ],
+  "examples": [
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_10.jpg",
+      "actual": "cardboard",
+      "category": "cardboard",
+      "confidence": 0.9806087613105774,
+      "correct": true
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_107.jpg",
+      "actual": "cardboard",
+      "category": "cardboard",
+      "confidence": 0.7988068461418152,
+      "correct": true
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_12.jpg",
+      "actual": "cardboard",
+      "category": "cardboard",
+      "confidence": 0.8470553755760193,
+      "correct": true
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_122.jpg",
+      "actual": "cardboard",
+      "category": "cardboard",
+      "confidence": 0.86030113697052,
+      "correct": true
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_13.jpg",
+      "actual": "cardboard",
+      "category": "cardboard",
+      "confidence": 0.8165546655654907,
+      "correct": true
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_168.jpg",
+      "actual": "cardboard",
+      "category": "cardboard",
+      "confidence": 0.9738808274269104,
+      "correct": true
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_121.jpg",
+      "actual": "cardboard",
+      "category": "glass",
+      "confidence": 0.3990316689014435,
+      "correct": false
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_175.jpg",
+      "actual": "cardboard",
+      "category": "plastic",
+      "confidence": 0.9132535457611084,
+      "correct": false
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_178.jpg",
+      "actual": "cardboard",
+      "category": "plastic",
+      "confidence": 0.828615128993988,
+      "correct": false
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_181.jpg",
+      "actual": "cardboard",
+      "category": "plastic",
+      "confidence": 0.5195612907409668,
+      "correct": false
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_188.jpg",
+      "actual": "cardboard",
+      "category": "plastic",
+      "confidence": 0.4868176579475403,
+      "correct": false
+    },
+    {
+      "path": "realwaste-main/RealWaste/Cardboard/Cardboard_222.jpg",
+      "actual": "cardboard",
+      "category": "paper",
+      "confidence": 0.9567062258720398,
+      "correct": false
+    }
+  ]
+}

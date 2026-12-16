@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "size": 160,
+  "epochs": 8,
+  "fine_tune_epochs": 2,
+  "batch_size": 24,
+  "learning_rate": 0.001,
+  "patience": 3,
+  "threshold": 0.7
+}

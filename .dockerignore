@@ -1,0 +1,13 @@
+**/__pycache__
+.venv
+.local-deps
+.torch
+.git
+data
+datasets
+weights
+samples
+reports
+frontend/node_modules
+frontend/.npm-cache
+frontend/dist

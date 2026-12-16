@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sv-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1328"/>
+      <stop offset="100%" stop-color="#06080F"/>
+    </linearGradient>
+    <linearGradient id="sv-prism" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10E5A0"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="sv-rim" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10E5A0" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#sv-bg)" stroke="url(#sv-rim)" stroke-width="2"/>
+  <path d="M16 23V16H23M41 16H48V23M48 41V48H41M23 48H16V41" stroke="url(#sv-prism)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 20L42 25.8V37.4L32 43.2L22 37.4V25.8L32 20Z" fill="url(#sv-prism)" fill-opacity="0.18" stroke="url(#sv-prism)" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M22 25.8L32 31.6L42 25.8M32 31.6V43.2" stroke="#F8FAFC" stroke-opacity="0.9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="31.6" r="2.2" fill="#10E5A0"/>
+</svg>

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "cardboard",
+    "name": "Cardboard",
+    "bin": "Brown bin",
+    "color": "#b77d52",
+    "icon": "package",
+    "description": "Corrugated boxes and packing board",
+    "guidance": "Flatten clean, dry boxes and remove packing material.",
+    "bin_id": "BIN-1",
+    "position": [
+      -4.14,
+      0,
+      2.15
+    ],
+    "action": "Route to material bin"
+  },
+  {
+    "id": "glass",
+    "name": "Glass",
+    "bin": "Teal bin",
+    "color": "#39c7bf",
+    "icon": "wine",
+    "description": "Glass bottles and jars",
+    "guidance": "Empty containers. Check local rules for broken glass.",
+    "bin_id": "BIN-2",
+    "position": [
+      -2.76,
+      0,
+      2.15
+    ],
+    "action": "Route to material bin"
+  },
+  {
+    "id": "metal",
+    "name": "Metal",
+    "bin": "Grey bin",
+    "color": "#9eacbd",
+    "icon": "cylinder",
+    "description": "Cans and other metal packaging",
+    "guidance": "Empty and rinse cans. Handle sharp edges carefully.",
+    "bin_id": "BIN-3",
+    "position": [
+      -1.38,
+      0,
+      2.15
+    ],
+    "action": "Route to material bin"
+  },
+  {
+    "id": "paper",
+    "name": "Paper",
+    "bin": "Blue bin",
+    "color": "#5e9eff",
+    "icon": "file",
+    "description": "Office paper and newspapers",
+    "guidance": "Keep paper clean and dry.",
+    "bin_id": "BIN-4",
+    "position": [
+      0,
+      0,
+      2.15
+    ],
+    "action": "Route to material bin"
+  },
+  {
+    "id": "plastic",
+    "name": "Plastic",
+    "bin": "Yellow bin",
+    "color": "#f5c653",
+    "icon": "bottle",
+    "description": "Plastic bottles and packaging",
+    "guidance": "Empty containers and check accepted resin codes locally.",
+    "bin_id": "BIN-5",
+    "position": [
+      1.38,
+      0,
+      2.15
+    ],
+    "action": "Route to material bin"
+  },
+  {
+    "id": "organic",
+    "name": "Organic",
+    "bin": "Green bin",
+    "color": "#62d888",
+    "icon": "leaf",
+    "description": "Food scraps and plant material",
+    "guidance": "Remove packaging before placing scraps in the organics stream.",
+    "bin_id": "BIN-6",
+    "position": [
+      2.76,
+      0,
+      2.15
+    ],
+    "action": "Route to material bin"
+  },
+  {
+    "id": "unknown",
+    "name": "Manual review",
+    "bin": "Review station",
+    "color": "#c090ff",
+    "icon": "scan",
+    "description": "Uncertain or unsupported material",
+    "guidance": "Inspect the item and confirm its disposal route.",
+    "bin_id": "BIN-7",
+    "position": [
+      4.14,
+      0,
+      2.15
+    ],
+    "action": "Inspect manually"
+  }
+]
